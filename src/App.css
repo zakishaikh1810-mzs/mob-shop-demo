@@ -1,0 +1,16 @@
+@keyframes marquee {
+  from { 
+    transform: translateX(0); 
+  }
+  to { 
+    transform: translateX(-50%); 
+  }
+}
+
+.animate-marquee-fast {
+  animation: marquee 12s linear infinite;   /* Faster speed */
+}
+
+.animate-marquee-fast:hover {
+  animation-play-state: paused;
+}   
